@@ -1,0 +1,11 @@
+.example-container {
+    width: 99%;
+    height: 780px;
+    margin: 10px;
+    display: flex;
+    border: 1px solid #555;
+    /* The background property is added to clearly distinguish the borders between drawer and main
+       content */
+    background: #eee;
+  }
+  
